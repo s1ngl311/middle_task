@@ -1,0 +1,148 @@
+{
+  "products" : [
+    {
+      "id": 1,
+      "title": "Лапша рамен",
+      "type": "food",
+      "price": 786,
+      "count": 0,
+      "imageUrl" : "https://basket-17.wbbasket.ru/vol2803/part280399/280399510/images/big/1.webp"
+    },
+    {
+      "id": 2,
+      "title": "Белые майки",
+      "type": "clothes",
+      "price": 245,
+      "count": 0,
+      "imageUrl" : "https://basket-17.wbbasket.ru/vol2729/part272997/272997118/images/big/1.webp"
+    },
+    {
+      "id": 3,
+      "title": "Болгарка",
+      "type": "technic",
+      "price": 123,
+      "count": 0,
+      "imageUrl": "https://basket-05.wbbasket.ru/vol723/part72372/72372701/images/big/1.webp"
+    },
+    {
+      "id": 4,
+      "title": "Дубайский шоколад",
+      "type": "food",
+      "price": 149,
+      "count": 0,
+      "imageUrl" : "https://basket-19.wbbasket.ru/vol3118/part311892/311892143/images/big/1.webp"
+    },
+    {
+      "id": 5,
+      "title": "Кепка летняя",
+      "type": "clothes",
+      "price": 929,
+      "count": 0,
+      "imageUrl" : "https://basket-04.wbbasket.ru/vol546/part54611/54611062/images/big/1.webp"
+    },
+    {
+      "id": 6,
+      "title": "Электробритва 3 в 1",
+      "type": "technic",
+      "price": 3399,
+      "count": 0,
+      "imageUrl": "https://basket-16.wbbasket.ru/vol2502/part250208/250208525/images/big/1.webp"
+    },
+    {
+      "id": 7,
+      "title": "Шоколадные батончики",
+      "type": "food",
+      "price": 917,
+      "count": 0,
+      "imageUrl" : "https://basket-08.wbbasket.ru/vol1162/part116294/116294269/images/big/1.webp"
+    },
+    {
+      "id": 8,
+      "title": "Рубашка оверсайз",
+      "type": "clothes",
+      "price": 16,
+      "count": 0,
+      "imageUrl" : "https://basket-18.wbbasket.ru/vol3047/part304773/304773703/images/big/1.webp"
+    },
+    {
+      "id": 9,
+      "title": "Датчик давления шин",
+      "type": "technic",
+      "price": 888,
+      "count": 0,
+      "imageUrl": "https://basket-20.wbbasket.ru/vol3346/part334687/334687074/images/big/1.webp"
+    },
+    {
+      "id": 10,
+      "title": "Печенье сэндвич с какао",
+      "type": "food",
+      "price": 2349,
+      "count": 0,
+      "imageUrl" : "https://basket-04.wbbasket.ru/vol551/part55173/55173632/images/big/1.webp"
+    },
+    {
+      "id": 11,
+      "title": "Шапка осенняя для новорожденных",
+      "type": "clothes",
+      "price": 4429,
+      "count": 0,
+      "imageUrl" : "https://basket-14.wbbasket.ru/vol2084/part208404/208404236/images/big/1.webp"
+    },
+    {
+      "id": 12,
+      "title": "Лобзик",
+      "type": "technic",
+      "price": 9829,
+      "count": 0,
+      "imageUrl": "https://basket-17.wbbasket.ru/vol2767/part276777/276777557/images/big/1.webp"
+    },
+    {
+      "id": 13,
+      "title": "Ассорти свных ушек",
+      "type": "food",
+      "price": 1249,
+      "count": 0,
+      "imageUrl" : "https://basket-13.wbbasket.ru/vol2015/part201505/201505215/images/big/1.webp"
+    },
+    {
+      "id": 14,
+      "title": "Спортивные штаны",
+      "type": "clothes",
+      "price": 5429,
+      "count": 0,
+      "imageUrl" : "https://basket-18.wbbasket.ru/vol2896/part289622/289622235/images/big/1.webp"
+    },
+    {
+      "id": 15,
+      "title": "Дрель-шуруповерт",
+      "type": "technic",
+      "price": 299,
+      "count": 0,
+      "imageUrl": "https://basket-16.wbbasket.ru/vol2437/part243773/243773960/images/big/1.webp"
+    },
+    {
+      "id": 16,
+      "title": "Фисташки",
+      "type": "food",
+      "price": 779,
+      "count": 0,
+      "imageUrl" : "https://basket-18.wbbasket.ru/vol2928/part292875/292875645/images/big/1.webp"
+    },
+    {
+      "id": 17,
+      "title": "Трусы боксеры",
+      "type": "clothes",
+      "price": 77,
+      "count": 0,
+      "imageUrl" : "https://basket-20.wbbasket.ru/vol3431/part343141/343141328/images/big/1.webp"
+    },
+    {
+      "id": 18,
+      "title": "Парогенератор",
+      "type": "technic",
+      "price": 11,
+      "count": 0,
+      "imageUrl": "https://basket-01.wbbasket.ru/vol126/part12632/12632907/images/big/1.webp"
+    }
+  ]
+}

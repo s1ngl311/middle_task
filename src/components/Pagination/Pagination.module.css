@@ -1,0 +1,28 @@
+.pagination {
+  background-color: var(--color-white);
+}
+.select a{
+    background-color: #425df8;
+    color: #fff;
+}
+.pagination li {
+  display: inline-block;
+}
+a {
+    display: inline-block;
+    color: #425df8;
+    text-align: center;
+    width: 45px;
+    height: 45px;
+    line-height: 42px;
+    border: 1px solid #425df8;
+    border-radius: 30px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+a:hover {
+  background-color: #425df8;
+  color: #fff;
+}
+

@@ -1,0 +1,26 @@
+/* .nav_block {
+  padding: 20px 50px;
+} */
+
+.nav_list {
+  display: flex;
+  gap: 20px;
+}
+
+.nav_item {
+  cursor: pointer;
+  padding: 5px;
+  font-size: 22px;
+}
+
+.nav_item:hover {
+  border-radius: 10px;
+  background-color: #f5f5f5;
+}
+
+
+.nav_item.active {
+  border-radius: 10px;
+  background-color: #425df8;
+  color: var(--color-white);
+}

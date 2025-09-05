@@ -1,0 +1,48 @@
+.sort {
+  position: relative;
+}
+
+.sort_static {
+  position: static;
+}
+
+.on_Click {
+  cursor: pointer;
+}
+.span_popup {
+  cursor: pointer;
+  color: #425df8;
+  border-bottom: 1px dashed;
+}
+
+.sort_label {
+  display: flex;
+  align-items: center;
+}
+
+.sort_label svg, b {
+  margin-right: 8px;
+}
+
+.sort_popup {
+  position: absolute;
+  right: 0;
+  margin-top: 15px;
+  background: #ffffff;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.09);
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px 0;
+  width: 160px;
+} 
+
+.sort_list {
+  overflow: hidden;
+  
+}
+
+.sort_item {
+  padding: 12px 20px;
+  cursor: pointer;
+}
+

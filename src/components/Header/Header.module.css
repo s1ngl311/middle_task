@@ -1,0 +1,48 @@
+.header_top {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-inline: 50px;
+
+}
+
+.header_bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+
+.h_products{
+  font-size: 36px;
+}
+
+.cart_svg {
+  cursor: pointer;
+}
+
+.cart_image {
+  display: flex;
+  border: 1px solid #425df8;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+.cart_image:hover {
+  background-color: #f0f0f0;
+}
+
+.total_count {
+  color: var(--color-white);
+  font-size: 14px;
+  margin-left: 5px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  line-height: 1;
+  padding: 5px;
+  background-color: #425df8;
+  border-radius: 10px;
+
+}
